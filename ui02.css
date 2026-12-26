@@ -1,0 +1,397 @@
+/* =====================================
+   TANROYALE AUTOMOBILES
+   UI 02 - BRAND SELECTION
+===================================== */
+
+
+/* 1. GENERAL SETTINGS */
+
+{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #000000;
+    color: #F2F0EA;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* 2. MAIN PAGE */
+
+.brand-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: #000000;
+}
+
+
+/* 3. HEADER */
+
+.navbar {
+    width: 100%;
+    height: 65px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    padding: 0 2.5%;
+    background: #000000;
+    border-bottom: 1px solid #202020;
+}
+
+.brand-identity h2 {
+    color: #DAA520;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    letter-spacing: 5px;
+}
+
+.brand-identity p {
+    color: #F2F0EA;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 8px;
+    letter-spacing: 4px;
+    margin-top: 4px;
+}
+
+
+/* 4. MAIN SELECTION SECTION */
+
+.selection-section {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 12px 30px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #DAA520;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 5px;
+    margin-bottom: 6px;
+}
+
+.selection-section h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 400;
+    color: #F2F0EA;
+}
+
+.subtitle {
+    color: #929292;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* 5. BRAND CAROUSEL */
+
+.carousel-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 28px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.brand-carousel {
+    width: 100%;
+    max-width: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.brand-card {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    background: transparent;
+    border: none;
+}
+
+/* SQUARE LOGO */
+
+.brand-logo-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 149px;
+    background: #141414;
+    border: 1px solid #292929;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    transition: all 0.4s ease;
+}
+
+.brand-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* BRAND NAME */
+
+.brand-card span {
+    color: #929292;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.4s ease;
+}
+
+/* CENTER BRAND */
+
+.brand-card.active {
+    flex: 1.2;
+}
+
+.brand-card.active .brand-logo-box {
+    max-width: 170px;
+    background: #1C1C1C;
+    border: 1px solid #DAA520;
+    box-shadow: 0 0 25px rgba(214, 188, 120, 0.12);
+}
+
+.brand-card.active span {
+    color: #DAA520;
+    font-size: 12px;
+}
+
+/* SIDE BRANDS */
+
+.brand-card:not(.active) {
+    opacity: 0.55;
+    transform: scale(0.88);
+}
+
+.brand-card:not(.active):hover {
+    opacity: 0.9;
+    transform: scale(0.94);
+}
+
+/* ARROWS */
+
+.carousel-arrow {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    background: transparent;
+    border: 1px solid #343434;
+    color: #DAA520;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.carousel-arrow:hover {
+    background: #DAA520;
+    color: #050505;
+}
+
+
+/* 6. INSTRUCTION */
+
+.carousel-instruction {
+    color: #FFFFFF;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+
+/* 7. DIVIDER */
+
+.gold-divider {
+    width: 55px;
+    height: 1px;
+    background: #DAA520;
+    margin: 20px auto 18px;
+}
+
+
+/* 8. UID SECTION */
+
+.uid-section {
+    text-align: center;
+}
+
+.uid-heading {
+    color: #929292;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.uid-section h2 {
+    color: #DAA520;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 7px;
+    margin-top: 9px;
+}
+
+
+/* 9. COPY BUTTON */
+
+.copy-button {
+    width: 150px;
+    margin-top: 13px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #DAA520;
+    color: #DAA520;
+    font-family: 'cormorant garamond', serif;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.copy-button:hover {
+    background: #DAA520;
+    color: #000000;
+}
+
+.uid-note {
+    color: #FFFFFF;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+
+/* 10. FOOTER */
+
+.page-footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 7%;
+    color: #777777;
+    font-size: 8px;
+    letter-spacing: 2px;
+    border-top: 1px solid #000000;
+    margin-top: auto;
+}
+
+
+/* 11. LAPTOP HEIGHT ADJUSTMENT */
+
+@media (max-height: 800px) {
+
+    .selection-section {
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    .carousel-container {
+        margin-top: 18px;
+    }
+
+    .brand-logo-box {
+        max-width: 145px;
+    }
+
+    .brand-card.active .brand-logo-box {
+        max-width: 165px;
+    }
+
+    .gold-divider {
+        margin-top: 13px;
+        margin-bottom: 12px;
+    }
+
+    .uid-section h2 {
+        font-size: 27px;
+        margin-top: 6px;
+    }
+
+    .copy-button {
+        margin-top: 9px;
+        padding: 8px;
+    }
+
+    .page-footer {
+        padding-top: 9px;
+        padding-bottom: 9px;
+    }
+}
+
+
+/* 12. MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: 60px;
+    }
+
+    .selection-section {
+        padding: 30px 12px;
+    }
+
+    .carousel-container {
+        gap: 5px;
+        margin-top: 30px;
+    }
+
+    .brand-carousel {
+        gap: 5px;
+    }
+
+    .brand-logo-box {
+        padding: 9px;
+    }
+
+    .brand-card span {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .brand-card.active span {
+        font-size: 9px;
+    }
+
+    .carousel-arrow {
+        width: 27px;
+        height: 32px;
+    }
+
+    .uid-section h2 {
+        font-family: 'cormorant garamond', serif;
+        font-size: 25px;
+        letter-spacing: 5px;
+    }
+
+    .page-footer {
+        gap: 10px;
+        padding: 12px 4%;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+}

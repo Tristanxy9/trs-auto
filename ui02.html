@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Choose Your Brand | Automobiles</title>
+
+    <link rel="stylesheet" href="ui02.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="brand-page">
+
+        <!-- HEADER -->
+        <header class="navbar">
+
+            <div class="brand-identity">
+                <h2>AUTOMOBILES</h2>
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <section class="selection-section">
+
+            <h3><p class="eyebrow">THE COLLECTION</p></h3>
+
+            <h1>Choose Your Brand</h1>
+
+            <p class="subtitle">
+                Explore our distinguished collection of automobiles.
+            </p>
+
+
+            <!-- BRAND CAROUSEL -->
+            <div class="carousel-container">
+
+                <button class="carousel-arrow"
+                        id="previousButton"
+                        aria-label="Previous brand"
+                        type="button">
+                    &#10094;
+                </button>
+
+                <div class="brand-carousel" id="brandCarousel">
+                    <!-- Brand logos generated using JavaScript -->
+                </div>
+
+                <button class="carousel-arrow"
+                        id="nextButton"
+                        aria-label="Next brand"
+                        type="button">
+                    &#10095;
+                </button>
+
+            </div>
+
+
+            <p class="carousel-instruction">
+                SELECT A BRAND TO CONTINUE
+            </p>
+
+            <div class="gold-divider"></div>
+
+
+            <!-- UID SECTION -->
+            <section class="uid-section">
+
+                <p class="uid-heading">YOUR CUSTOMER IDENTIFICATION</p>
+
+                <h2 id="customerUID">---</h2>
+
+                <button class="copy-button"
+                        id="copyButton"
+                        type="button">
+
+                    <span id="copyButtonText">COPY CODE</span>
+
+                </button>
+
+                <p class="uid-note" id="uidNote">
+                    Keep your identification code for future reference.
+                </p>
+
+            </section>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="page-footer">
+            <span>AUTOMOBILES</span>
+            <span>DRIVEN BY DISTINCTION</span>
+        </footer>
+
+    </main>
+
+    <script src="ui02.js"></script>
+
+</body>
+</html>

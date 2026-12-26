@@ -1,0 +1,251 @@
+/* =====================================
+   TANROYALE AUTOMOBILES
+   UI 03 - MODEL SELECTION
+===================================== */
+
+
+/* 1. GENERAL SETTINGS */
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #000000;
+    color: #F2F0EA;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* 2. MAIN PAGE */
+
+.model-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #000000;
+}
+
+
+/* 3. HEADER */
+
+.navbar {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    padding: 0 2.5%;
+    background: #000000;
+    border-bottom: 1px solid #202020;
+}
+
+.brand-identity h2 {
+    color: #DAA520;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 5px;
+}
+
+
+/* 4. MAIN CONTENT */
+
+.selection-section {
+    width: 100%;
+    max-width: none;
+    margin: auto;
+    padding: 15px 2%;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #DAA520;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 5px;
+    margin-bottom: 8px;
+}
+
+.selection-section h1 {
+    color: #F2F0EA;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #929292;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+
+/* 5. MODEL CONTAINER */
+
+.model-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+
+/* 6. MODEL CARD */
+
+.model-card {
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.model-card:hover {
+    transform: translateY(-6px);
+}
+
+
+/* 7. VEHICLE IMAGE */
+
+.model-image-box {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    background: #000000;
+    border: 1px solid #252525;
+}
+
+.model-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.model-card:hover .model-image-box img {
+    transform: scale(1.04);
+}
+
+
+/* 8. MODEL NAME */
+
+.model-name {
+    display: block;
+    margin-top: 17px;
+    color: #DAA520;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* 9. SELECTION INSTRUCTION */
+
+.selection-instruction {
+    margin-top: 35px;
+    color: #DAA520;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* 10. GOLD DIVIDER */
+
+.gold-divider {
+    width: 65px;
+    height: 1px;
+    margin: 20px auto;
+    background: #DAA520;
+}
+
+
+/* 11. BRAND NOTE */
+
+.brand-note {
+    color: #929292;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+/* 12. FOOTER */
+
+.page-footer {
+    width: 100%;
+    padding: 17px 2.5%;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #202020;
+    color: #777777;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* 13. RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .selection-section {
+        padding: 25px 16px;
+    }
+
+    .model-container {
+        gap: 10px;
+    }
+
+    .model-name {
+        font-size: 16px;
+    }
+
+    .subtitle {
+        margin-bottom: 25px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .model-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .model-image-box {
+        aspect-ratio: 16 / 9;
+    }
+
+} 
+.back-navigation {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    text-align: left;
+} 
+.back-button {
+    background: transparent;
+    border: 1px solid #DAA520;
+    color: #DAA520;
+    padding: 9px 19px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: #DAA520;
+    color: #000000;
+} 

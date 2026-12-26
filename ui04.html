@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TanRoyalé Automobiles | Vehicle Details</title>
+
+    <link rel="stylesheet" href="ui04.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+    <main class="vehicle-page">
+
+
+        <!-- HEADER -->
+
+        <header class="navbar">
+
+            <div class="brand-identity">
+                <h2>AUTOMOBILES</h2>
+            </div>
+
+            <button id="backButton" class="back-button">
+                &#8592; BACK
+            </button>
+
+        </header>
+
+
+        <!-- ORIGINAL UPPER SECTION -->
+
+        <section class="selection-section">
+
+            <h1>The Art of Performance</h1>
+
+            <p class="subtitle">
+                Explore our distinguish collection of Automobiles.
+            </p>
+
+        </section>
+
+
+        <!-- SELECTED VEHICLE NAME -->
+
+        <section class="vehicle-heading">
+
+            <h2 id="vehicleName">VEHICLE NAME</h2>
+
+        </section>
+
+
+        <!-- TWO MAIN RECTANGLES -->
+
+        <main class="vehicle-container">
+
+
+            <!-- LEFT: VEHICLE GALLERY -->
+
+            <section class="gallery-panel">
+
+                <div class="main-image-container">
+
+                    <img
+                        id="mainCarImage"
+                        src=""
+                        alt="Selected Vehicle"
+                    >
+
+                </div>
+
+
+                <!-- IMAGE NAVIGATION -->
+
+                <div class="gallery-navigation">
+
+                    <button id="prevImage">
+                        &#8592;
+                    </button>
+
+                    <div class="image-indicators">
+
+                        <button class="image-dot active" data-index="0">P1</button>
+
+                        <button class="image-dot" data-index="1">P2</button>
+
+                        <button class="image-dot" data-index="2">P3</button>
+
+                        <button class="image-dot" data-index="3">P4</button>
+
+                    </div>
+
+                    <button id="nextImage">
+                        &#8594;
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- RIGHT: SPECIFICATIONS -->
+
+            <section class="specifications-panel">
+
+                <h2>VEHICLE SPECIFICATIONS</h2>
+
+                <div id="specificationsContent">
+
+                    <!-- Specifications inserted through JavaScript -->
+
+                </div>
+
+                <button id="inspectionButton">
+                    SCHEDULE AN INSPECTION
+                </button>
+
+            </section>
+
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer class="page-footer">
+
+            <span>AUTOMOBILES</span>
+
+            <span>DRIVEN BY DISTINCTION</span>
+
+        </footer>
+
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="ui04.js"></script>
+
+</body>
+
+</html>
